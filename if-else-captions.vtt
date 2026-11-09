@@ -1,0 +1,92 @@
+WEBVTT
+
+00:00.000 --> 00:05.760
+The purpose of my program is to make a target game where the player clicks a
+
+00:05.760 --> 00:12.000
+moving blue ball to earn points. Red subtracts 25 points. Yellow adds 25 points
+
+00:12.000 --> 00:19.680
+and green adds 50. So if we play here, the ball will start to move and I will tap as
+
+00:19.680 --> 00:24.760
+many times I can while it's in the yellow. Now we're in yellow. Oh, well it was not
+
+00:24.760 --> 00:32.340
+fully in the yellow. So I'm negative 50 now. Let's see. Let's see. Come on, can I
+
+00:32.340 --> 00:36.960
+get closer? Here we go. Here we go. Let's get some points back. Alright, 25 points
+
+00:36.960 --> 00:42.960
+back. Let's get some more. 25, boom, boom, boom, boom. As many as we can while it's
+
+00:42.960 --> 00:53.080
+in there are 350 now. Nothing. Oh, only 350. Not my highest score, but as you can
+
+00:53.080 --> 00:57.720
+see, the green flag starts the program and then reset moves the ball just back to
+
+00:57.720 --> 01:01.280
+its starting. So that's score to zero and clears its speech bubble and then it
+
+01:01.280 --> 01:06.680
+waits one second. So it then repeats 10 times and glides to random positions on
+
+01:06.680 --> 01:13.780
+the screen. And yeah, when you press the when you when you actually tap on the
+
+01:13.780 --> 01:21.780
+blue ball, it will take a look and see if what color it's touching. So if it's
+
+01:21.780 --> 01:25.480
+touching one of these colors, if it's touching red, then it will subtract the
+
+01:25.480 --> 01:30.720
+score. But if it's touching yellow, it will add 25. And if it's touching green, it
+
+01:30.720 --> 01:37.440
+will add 50. And also it says the little speech bubbles as well. And then if your
+
+01:37.440 --> 01:42.680
+score is less than zero here, it will say better luck next time after it's fully
+
+01:42.680 --> 01:50.680
+repeated three times. So sorry, 10 times. And so that's to signify the end of the
+
+01:50.680 --> 01:54.280
+game. And so that only happens if you're negative because of this if statement. But
+
+01:54.280 --> 01:59.780
+if it's positive, then it'll say good game. And then it will also say if it's
+
+01:59.780 --> 02:06.580
+positive, it will, if it's like say you get a score of 650, it will say good
+
+02:06.580 --> 02:09.480
+game. And then we'll also say, wow, that's a lot of points because the L
+
+02:09.480 --> 02:18.480
+statement runs and the if statement runs. So yeah, it all is. So it uses these
+
+02:18.480 --> 02:27.180
+three if statements to check basically exactly when it's touching. And that's
+
+02:27.180 --> 02:34.280
+basically how the program works. Now, if I were to change the points to score to
+
+02:34.280 --> 02:41.780
+zero or to a different number than zero, it would score like to say maybe less
+
+02:41.780 --> 02:47.080
+than 100. That would make it so that you would have to get over 100 to not have
+
+02:47.080 --> 02:50.880
+that say better luck next time. Otherwise, say you get 50, it would say better
+
+02:50.880 --> 02:57.880
+luck next time. And they would just run slightly differently than. Yeah, that's
+
+02:57.880 --> 03:02.380
+about the end of my video. Thank you for listening and have a good day.
+
