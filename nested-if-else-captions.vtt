@@ -1,0 +1,164 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.010
+So the purpose of my program is to help Norman the penguin
+decide what to do at the beach. His swimming ability and
+
+00:00:03.010 --> 00:00:06.020
+age
+
+00:00:06.280 --> 00:00:13.800
+determine whether he swims in the ocean, stays on shore,
+or builds a sandcastle. So if we click the green flag,
+
+00:00:14.440 --> 00:00:17.040
+do you know how to swim? And say we answer no.
+
+00:00:18.840 --> 00:00:24.720
+Here is one complete run. I answer no, so Norman says he
+does not know how to swim and glides to the sandcastle.
+
+00:00:25.800 --> 00:00:27.120
+so
+
+00:00:27.120 --> 00:00:29.120
+If we click the green flag again
+
+00:00:30.360 --> 00:00:35.040
+It will ask us again. The green flag starts the program.
+The supplied reset block returns Norman to x minus 50, y
+
+00:00:35.040 --> 00:00:39.720
+minus 80,
+
+00:00:39.960 --> 00:00:43.520
+clears the age display, and waits one second. Then the age
+stores a random whole number from five through ten, right
+
+00:00:43.520 --> 00:00:47.080
+here.
+
+00:00:47.960 --> 00:00:53.240
+The ask-and-wait block pauses for my response, which is
+stored in answer.
+
+00:00:53.240 --> 00:01:00.320
+My code works by using nested if elses in this part to
+check
+
+00:01:01.160 --> 00:01:08.760
+swimming ability first and age only when needed. The outer
+condition checks whether answer equals Y. If that is true,
+
+00:01:08.760 --> 00:01:14.080
+the program enters this branch and checks whether age is
+greater than seven. So then you would be here.
+
+00:01:15.960 --> 00:01:17.960
+So say
+
+00:01:17.960 --> 00:01:23.720
+we change this number. I am just going to stop it real
+quick. Say we change these numbers both to be 10.
+
+00:01:24.880 --> 00:01:31.120
+Then at age 10 the inner condition is true. If we click
+the green flag,
+
+00:01:31.760 --> 00:01:34.480
+so we answer yes, and
+
+00:01:35.840 --> 00:01:37.600
+Now
+
+00:01:37.600 --> 00:01:42.420
+at age 10, the inner condition is true. Norman displays
+the swimming message for two seconds, then glides for one
+
+00:01:42.420 --> 00:01:47.240
+second to x minus 50, y 30, in the ocean.
+
+00:01:48.080 --> 00:01:51.640
+So that is basically playing out this exact case right
+here.
+
+00:01:52.400 --> 00:01:55.640
+So say we change both random numbers to seven.
+
+00:01:58.000 --> 00:02:00.580
+We run it again, and we say Y.
+
+00:02:03.920 --> 00:02:08.360
+Then at age seven, the inner condition is false because
+seven is not greater than seven.
+
+00:02:08.560 --> 00:02:13.800
+Its else displays the message about being too young to
+swim alone for two seconds.
+
+00:02:14.000 --> 00:02:17.760
+There is no glide in this branch, so Norman stays in his
+starting position.
+
+00:02:18.560 --> 00:02:24.460
+So then if we take a look, I am just going to restore
+these to the original values.
+
+00:02:24.640 --> 00:02:28.760
+If we take a look at the outer else, the outer else
+handles N.
+
+00:02:28.760 --> 00:02:33.000
+It displays the sandcastle message for two seconds and
+glides for one second to x 50, y minus 20. The age
+
+00:02:33.000 --> 00:02:37.240
+condition is skipped completely.
+
+00:02:38.040 --> 00:02:40.040
+So that is if you answer no.
+
+00:02:40.040 --> 00:02:49.960
+This version expects Y or N. Any response that does not
+match Y also takes this outer else as well.
+
+00:02:49.960 --> 00:02:53.360
+So say they put in something besides Y or N, it would
+immediately go to here.
+
+00:02:55.360 --> 00:03:00.040
+I have now restored the original random range of five to
+ten.
+
+00:03:01.040 --> 00:03:02.360
+if we
+
+00:03:02.360 --> 00:03:05.320
+take a look here at age greater than seven.
+
+00:03:05.920 --> 00:03:11.740
+If I were to change this condition from age greater than
+seven to age greater than six, the program—
+
+00:03:11.740 --> 00:03:18.820
+so I did this—the program would run differently for a
+seven-year-old who answers Y, because they would then
+
+00:03:19.600 --> 00:03:25.200
+be able to basically go into this inner loop and actually
+go swimming in the ocean.
+
+00:03:26.640 --> 00:03:31.120
+So, Norman would then in that case swim instead of staying
+on the shore,
+
+00:03:31.580 --> 00:03:35.290
+just because seven is greater than six. So answering N
+would still lead to the sandcastle because that path never
+
+00:03:35.290 --> 00:03:39.000
+checks age.
+
+00:03:39.000 --> 00:03:44.600
+So if you answer N, then you will always end up going to
+the sandcastle, no matter how old you are.
